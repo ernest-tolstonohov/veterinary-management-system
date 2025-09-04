@@ -1,0 +1,14 @@
+# Compiled files
+/build/
+/bin/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+
+# Editor/OS files
+.vscode/
+*.swp
+*~
+.DS_Store
